@@ -1,0 +1,19 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+llmfit-v*/
+llmfit-v*.tar.gz
+llmfit-v*.tar.gz.sha256
+/usr/
+/DEBIAN/
+/t/
+.llmfit_release_name
+
+.idea/*
+.DS_Store

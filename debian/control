@@ -1,0 +1,27 @@
+Source: llmfit
+Section: utils
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Build-Depends: debhelper-compat (= 13), wget, ca-certificates
+Standards-Version: 4.6.2
+Homepage: https://github.com/AlexsJones/llmfit
+Rules-Requires-Root: no
+
+Package: llmfit
+Architecture: amd64 arm64 riscv64
+Depends: ${misc:Depends}, ${llmfit:Depends}
+Suggests: pciutils, vulkan-tools, rocm-smi, curl
+Description: find which local LLMs run well on your hardware
+ llmfit detects your system RAM, CPU and GPUs (NVIDIA, AMD, Intel, Apple
+ Silicon, Ascend) and scores hundreds of open-weight language models for
+ fit, estimated speed and quality at each quantization. It runs as an
+ interactive terminal UI or as plain CLI commands (fit, recommend, plan,
+ info, diff) with JSON and CSV output, and can download GGUF weights, start
+ llama.cpp, benchmark running Ollama, llama.cpp, vLLM or LM Studio servers,
+ plan Kubernetes or Ray GPU clusters, and serve a REST API and MCP server.
+ .
+ GPU detection uses the vendor tools when they are installed: nvidia-smi
+ (from the NVIDIA driver), rocm-smi, lspci (pciutils) and vulkaninfo
+ (vulkan-tools). The TUI also starts a local web dashboard on 127.0.0.1:8787
+ (--no-dashboard turns it off). The amd64 and arm64 builds are single static
+ binaries. llmfit never upgrades itself: updates come through apt.

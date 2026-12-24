@@ -1,0 +1,22 @@
+llmfit (FULL_VERSION) stable; urgency=low
+
+  ## 1.1.27 (2026-12-21)
+
+  Features
+  - Uncensored model filter in fit and the TUI Filter popup.
+  - fit: size memory for an agent loop with --agent-turns and
+    --agent-turn-tokens.
+  - doctor: show the latest release and the upgrade command.
+  - tui: best trade-off marker, Trade-off filter and ranking presets; bench
+    the models of every running provider in Inference Bench.
+  - cluster: leave out MIG and shared GPUs in Kubernetes discovery.
+  - providers: detect Rapid-MLX as an MLX runtime.
+
+  Bug fixes
+  - models: size dense weights in GiB; some verdicts move up a grade.
+  - fit and plan: keep untied input embeddings out of the GPU budget.
+  - download: choose the smallest GGUF model when none fits.
+  - cli: refuse --csv and --json on commands that cannot print them.
+
+  Older entries have been trimmed. The complete upstream changelog lives at
+  https://github.com/AlexsJones/llmfit/blob/main/CHANGELOG.md
